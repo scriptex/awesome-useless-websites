@@ -148,6 +148,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Unroll the Toilet Paper](https://weirdnsilly.com/useless-lab/toilet-paper) - Scroll or drag to pull 120 sheets off a roll onto the bathroom floor. Scroll back up to roll it back on.
 
+[absurdata](https://absurdata.xyz/) - Absurd but true facts, each with the Wikipedia sentence it comes from.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
