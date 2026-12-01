@@ -152,6 +152,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Guess the Animal Game](https://guesstheanimalgame.com/) - Identify today's mystery creature from 365 real animal species using darkroom silhouettes, an evolutionary clade tree, and 163 real wildlife recordings—free in the browser with no sign-up.
 
+[BhookFlix](https://www.bhookflix.com) - Order food, watch the rider get close, and never receive it.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
