@@ -154,6 +154,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [BhookFlix](https://www.bhookflix.com) - Order food, watch the rider get close, and never receive it.
 
+[Harry Potter House Quiz](https://harrypotterhousequiz.net/) - Answer twelve Hogwarts scenarios in an unofficial house quiz and see the choices behind your result.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
