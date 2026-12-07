@@ -156,6 +156,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Harry Potter House Quiz](https://harrypotterhousequiz.net/) - Answer twelve Hogwarts scenarios in an unofficial house quiz and see the choices behind your result.
 
+[Can you feel 4 seconds?](https://artigram.cafeboon.com/p/yag434q) - Hold a red button blind for exactly 4 seconds and see how far off you were.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
