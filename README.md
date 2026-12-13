@@ -160,6 +160,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Pet the Cat](https://catsudoku.org/pet-the-cat) - Stroke a virtual cat with your mouse or finger and listen to it purr.
 
+[Monglebee Playground](https://monglebee-works.github.io/en/play/) - A shelf of tiny useless web toys, from a button you can press once a day to a backward clock and a New Year resolution expiry label.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
