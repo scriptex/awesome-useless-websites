@@ -158,6 +158,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Can you feel 4 seconds?](https://artigram.cafeboon.com/p/yag434q) - Hold a red button blind for exactly 4 seconds and see how far off you were.
 
+[Pet the Cat](https://catsudoku.org/pet-the-cat) - Stroke a virtual cat with your mouse or finger and listen to it purr.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
