@@ -166,6 +166,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Piggy Wash 3D](https://minigamegpt.com/games/piggy-wash/) - Hose the mud off a muddy 3D piglet until it is spotless, for no reason at all.
 
+[FLAMES Game](https://www.lovecalcs.com/flames-game) - The old school-notebook game online: type two names, cross out the shared letters and see if you end up Friends, Lovers or Enemies.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
