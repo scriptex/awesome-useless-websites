@@ -164,6 +164,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Sablet](https://sablet.xn--udsye.art/) - An anonymous reading room curated by a silent black cat where you send the cat over the eaves to fetch a stranger's wax-sealed note.
 
+[Piggy Wash 3D](https://minigamegpt.com/games/piggy-wash/) - Hose the mud off a muddy 3D piglet until it is spotless, for no reason at all.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
