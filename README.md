@@ -168,6 +168,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [FLAMES Game](https://www.lovecalcs.com/flames-game) - The old school-notebook game online: type two names, cross out the shared letters and see if you end up Friends, Lovers or Enemies.
 
+[vivyTV](https://vivyv.com) - A small anime streaming site I built myself. No ads, no popups, just open and watch.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
