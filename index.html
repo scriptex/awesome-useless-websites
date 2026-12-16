@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A carousel of the internet's most gloriously useless websites."
+    />
+    <meta name="theme-color" content="#f5f4ee" />
+    <title>Useless Websites — The Internet's Least Productive Index</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #20231d;
+        --muted: #777a70;
+        --paper: #f5f4ee;
+        --card: #fffefa;
+        --line: #dedfd5;
+        --lime: #d7ff63;
+        --green: #355331;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 12% 18%, #e8ebd9 0, transparent 34rem),
+          var(--paper);
+        color: var(--ink);
+        font-family:
+          "Avenir Next", Avenir, "Segoe UI", sans-serif;
+      }
+
+      button,
+      a {
+        color: inherit;
+        font: inherit;
+      }
+
+      .page {
+        display: flex;
+        min-height: 100vh;
+        flex-direction: column;
+        width: min(100% - 48px, 1180px);
+        margin: 0 auto;
+      }
+
+      .topbar,
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .topbar {
+        min-height: 88px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 30px;
+        height: 30px;
+        place-items: center;
+        border-radius: 50%;
+        background: var(--lime);
+        font-size: 16px;
+      }
+
+      .topbar-note,
+      .eyebrow,
+      .slide-meta,
+      .status,
+      .footer {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      }
+
+      .topbar-note {
+        color: var(--muted);
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      main {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        justify-content: center;
+        padding: 66px 0 58px;
+      }
+
+      .intro {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 32px;
+        margin-bottom: 34px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        margin: 0 0 19px;
+        color: var(--green);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #81a760;
+        content: "";
+      }
+
+      h1 {
+        max-width: 700px;
+        margin: 0;
+        font-size: clamp(42px, 6.6vw, 78px);
+        font-weight: 650;
+        letter-spacing: -0.075em;
+        line-height: 0.98;
+      }
+
+      h1 em {
+        color: #78834c;
+        font-family: Georgia, serif;
+        font-weight: 400;
+      }
+
+      .intro-copy {
+        max-width: 300px;
+        margin: 0 0 4px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.65;
+      }
+
+      .carousel {
+        overflow: hidden;
+        border: 1px solid #e8e8df;
+        border-radius: 15px;
+        background: var(--card);
+        box-shadow: 0 20px 60px #29321b0a;
+      }
+
+      .carousel-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 57px;
+        padding: 0 26px;
+        border-bottom: 1px solid #edede6;
+      }
+
+      .slide-meta {
+        color: var(--muted);
+        font-size: 11px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .slide-meta strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      .live-indicator {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--green);
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 10px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .live-indicator::before {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #83b35b;
+        content: "";
+      }
+
+      .slide {
+        display: grid;
+        min-height: 320px;
+        grid-template-columns: minmax(0, 1fr) 265px;
+        align-items: center;
+        gap: 30px;
+        padding: 38px 56px 42px;
+      }
+
+      .slide-content {
+        max-width: 650px;
+      }
+
+      .slide-number {
+        display: block;
+        margin-bottom: 18px;
+        color: #85877e;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 12px;
+      }
+
+      .slide h2 {
+        max-width: 650px;
+        margin: 0;
+        font-size: clamp(34px, 4.5vw, 57px);
+        font-weight: 600;
+        letter-spacing: -0.065em;
+        line-height: 1.02;
+      }
+
+      .slide-description {
+        max-width: 590px;
+        margin: 18px 0 25px;
+        color: #696c63;
+        font-size: 15px;
+        line-height: 1.7;
+      }
+
+      .visit-link {
+        display: inline-flex;
+        min-height: 45px;
+        align-items: center;
+        gap: 19px;
+        padding: 0 17px;
+        border-radius: 6px;
+        background: var(--ink);
+        color: white;
+        font-size: 12px;
+        font-weight: 650;
+        text-decoration: none;
+        transition:
+          background 160ms ease,
+          transform 160ms ease;
+      }
+
+      .visit-link:hover {
+        transform: translateY(-2px);
+        background: var(--green);
+      }
+
+      .visit-link:focus-visible,
+      .control:focus-visible,
+      .random-button:focus-visible {
+        outline: 3px solid #98ba5e;
+        outline-offset: 3px;
+      }
+
+      .visit-link span {
+        font-size: 17px;
+      }
+
+      .slide-art {
+        position: relative;
+        display: grid;
+        width: 225px;
+        height: 225px;
+        place-items: center;
+        justify-self: center;
+        border-radius: 50%;
+        background:
+          radial-gradient(circle at 54% 46%, #f6ffc9 0 15%, transparent 15.5%),
+          radial-gradient(circle at 50% 50%, #d7ff63 0 38%, transparent 38.5%),
+          radial-gradient(circle at 50% 50%, #eff7d7 0 65%, transparent 65.5%);
+      }
+
+      .art-core {
+        position: relative;
+        display: grid;
+        width: 74px;
+        height: 74px;
+        place-items: center;
+        border: 1px solid #35533130;
+        border-radius: 50%;
+        background: #fffefa;
+        color: var(--green);
+        font-family: Georgia, serif;
+        font-size: 36px;
+        transform: rotate(-12deg);
+      }
+
+      .art-label {
+        position: absolute;
+        right: 2px;
+        bottom: 28px;
+        padding: 9px 11px;
+        border: 1px solid #e4e6d9;
+        border-radius: 4px;
+        background: #fffefa;
+        color: #4a5441;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 9px;
+        letter-spacing: 0.08em;
+        transform: rotate(5deg);
+      }
+
+      .carousel-bottom {
+        display: flex;
+        min-height: 68px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 26px;
+        border-top: 1px solid #edede6;
+      }
+
+      .progress-track {
+        overflow: hidden;
+        width: min(240px, 33vw);
+        height: 3px;
+        border-radius: 9px;
+        background: #eceee6;
+      }
+
+      .progress-fill {
+        width: 0;
+        height: 100%;
+        background: #70864a;
+        transition: width 180ms ease;
+      }
+
+      .controls {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+      }
+
+      .random-button,
+      .control {
+        display: inline-flex;
+        min-height: 36px;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        background: transparent;
+        cursor: pointer;
+      }
+
+      .random-button {
+        gap: 8px;
+        padding: 0 12px;
+        color: #56594f;
+        font-size: 11px;
+        font-weight: 600;
+      }
+
+      .random-button span {
+        color: #7a8a4c;
+        font-size: 15px;
+      }
+
+      .control {
+        width: 38px;
+        font-size: 18px;
+        transition:
+          background 150ms ease,
+          border-color 150ms ease;
+      }
+
+      .random-button:hover,
+      .control:hover:not(:disabled) {
+        border-color: #b7c197;
+        background: #f3f6e9;
+      }
+
+      .control:disabled,
+      .random-button:disabled {
+        cursor: not-allowed;
+        opacity: 0.42;
+      }
+
+      .status {
+        min-height: 20px;
+        margin: 16px 2px 0;
+        color: var(--muted);
+        font-size: 11px;
+        line-height: 1.6;
+      }
+
+      .status.error {
+        color: #a13d32;
+      }
+
+      .empty-state {
+        padding: 90px 24px;
+        text-align: center;
+      }
+
+      .empty-state h2 {
+        margin: 0 0 12px;
+        font-size: 28px;
+        letter-spacing: -0.05em;
+      }
+
+      .empty-state p {
+        max-width: 430px;
+        margin: 0 auto;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.6;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      .footer {
+        min-height: 66px;
+        gap: 16px;
+        border-top: 1px solid var(--line);
+        color: #777a70;
+        font-size: 10px;
+        letter-spacing: 0.025em;
+      }
+
+      .footer a {
+        text-decoration-color: #b3b6aa;
+        text-underline-offset: 3px;
+      }
+
+      @media (max-width: 700px) {
+        .page {
+          width: min(100% - 32px, 560px);
+        }
+
+        .topbar {
+          min-height: 70px;
+        }
+
+        .topbar-note {
+          font-size: 9px;
+        }
+
+        main {
+          justify-content: flex-start;
+          padding: 58px 0 40px;
+        }
+
+        .intro {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 18px;
+          margin-bottom: 26px;
+        }
+
+        .eyebrow {
+          margin-bottom: 16px;
+        }
+
+        .intro-copy {
+          max-width: 390px;
+          font-size: 13px;
+        }
+
+        .carousel-top {
+          min-height: 51px;
+          padding: 0 17px;
+        }
+
+        .slide {
+          min-height: 375px;
+          grid-template-columns: 1fr;
+          gap: 10px;
+          padding: 30px 24px 23px;
+        }
+
+        .slide-art {
+          display: none;
+        }
+
+        .slide h2 {
+          font-size: clamp(35px, 9vw, 50px);
+        }
+
+        .slide-description {
+          margin: 15px 0 21px;
+          font-size: 14px;
+        }
+
+        .carousel-bottom {
+          min-height: 64px;
+          padding: 0 14px;
+        }
+
+        .random-button {
+          padding: 0 9px;
+          font-size: 10px;
+        }
+
+        .controls {
+          gap: 6px;
+        }
+
+        .control {
+          width: 34px;
+        }
+
+        .footer {
+          align-items: flex-start;
+          flex-direction: column;
+          justify-content: center;
+          gap: 6px;
+          padding: 14px 0;
+          font-size: 9px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Useless websites home">
+          <span class="brand-mark" aria-hidden="true">◎</span>
+          <span>THE USELESS INDEX</span>
+        </a>
+        <span class="topbar-note">A catalog of important nothing</span>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">The internet's least productive index</p>
+            <h1 id="page-title">A little less <em>useful.</em></h1>
+          </div>
+          <p class="intro-copy">
+            A hand-picked collection of websites with absolutely no pressing
+            reason to exist. And yet, here we are.
+          </p>
+        </section>
+
+        <section class="carousel" aria-label="Useless websites carousel">
+          <div class="carousel-top">
+            <span class="slide-meta" id="counter">Checking the list</span>
+            <span class="live-indicator" id="availability">Verifying links</span>
+          </div>
+          <div class="slide" id="slide" aria-live="polite" aria-atomic="true" hidden>
+            <div class="slide-content">
+              <span class="slide-number" id="slide-number"></span>
+              <h2 id="site-name"></h2>
+              <p class="slide-description" id="site-description"></p>
+              <a class="visit-link" id="visit-link" target="_blank" rel="noopener noreferrer">
+                Visit website <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div class="slide-art" aria-hidden="true">
+              <span class="art-core">?</span>
+              <span class="art-label">WHY NOT</span>
+            </div>
+          </div>
+          <div class="empty-state" id="empty-state" hidden>
+            <h2>Nothing to see here. Literally.</h2>
+            <p id="empty-message">
+              None of the listed websites responded. Try again in a little while.
+            </p>
+          </div>
+          <div class="carousel-bottom">
+            <div class="progress-track" role="progressbar" aria-label="Website checks" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="controls" aria-label="Carousel controls">
+              <button class="random-button" id="random" type="button" disabled>
+                <span aria-hidden="true">⤨</span> Surprise me
+              </button>
+              <button class="control" id="previous" type="button" aria-label="Previous website" disabled>‹</button>
+              <button class="control" id="next" type="button" aria-label="Next website" disabled>›</button>
+            </div>
+          </div>
+        </section>
+        <p class="status" id="status" role="status" aria-live="polite">Reading the README…</p>
+      </main>
+
+      <footer class="footer">
+        <span>Made for people with a few minutes to waste.</span>
+        <a href="https://github.com/scriptex/awesome-useless-websites#useless-websites">
+          The full list lives in the README ↗
+        </a>
+      </footer>
+    </div>
+
+    <script>
+      const elements = {
+        availability: document.querySelector("#availability"),
+        counter: document.querySelector("#counter"),
+        emptyMessage: document.querySelector("#empty-message"),
+        emptyState: document.querySelector("#empty-state"),
+        next: document.querySelector("#next"),
+        previous: document.querySelector("#previous"),
+        progress: document.querySelector(".progress-track"),
+        progressFill: document.querySelector("#progress-fill"),
+        random: document.querySelector("#random"),
+        slide: document.querySelector("#slide"),
+        slideNumber: document.querySelector("#slide-number"),
+        siteDescription: document.querySelector("#site-description"),
+        siteName: document.querySelector("#site-name"),
+        status: document.querySelector("#status"),
+        visitLink: document.querySelector("#visit-link"),
+      };
+
+      let availableSites = [];
+      let activeIndex = 0;
+
+      function secureCheckUrl(address) {
+        const url = new URL(address);
+        if (window.location.protocol === "https:" && url.protocol === "http:") {
+          url.protocol = "https:";
+        }
+        return url;
+      }
+
+      async function isReachable(site) {
+        const controller = new AbortController();
+        const timeout = window.setTimeout(() => controller.abort(), 5000);
+
+        try {
+          await fetch(site.checkUrl, {
+            method: "HEAD",
+            mode: "no-cors",
+            cache: "no-store",
+            signal: controller.signal,
+          });
+          return true;
+        } catch (error) {
+          if (
+            error instanceof TypeError ||
+            (error instanceof DOMException && error.name === "AbortError")
+          ) {
+            return false;
+          }
+          throw error;
+        } finally {
+          window.clearTimeout(timeout);
+        }
+      }
+
+      function renderSlide() {
+        const site = availableSites[activeIndex];
+        if (!site) return;
+
+        elements.slideNumber.textContent = `NO. ${String(activeIndex + 1).padStart(2, "0")}`;
+        elements.siteName.textContent = site.name;
+        elements.siteDescription.textContent = site.description;
+        elements.visitLink.href = site.url;
+        elements.counter.textContent = `${String(activeIndex + 1).padStart(2, "0")} / ${String(availableSites.length).padStart(2, "0")} available`;
+        elements.progressFill.style.width = `${((activeIndex + 1) / availableSites.length) * 100}%`;
+        elements.previous.disabled = availableSites.length < 2;
+        elements.next.disabled = availableSites.length < 2;
+        elements.random.disabled = availableSites.length < 2;
+      }
+
+      function showSlide(index) {
+        activeIndex = (index + availableSites.length) % availableSites.length;
+        renderSlide();
+      }
+
+      async function loadSites() {
+        elements.status.classList.remove("error");
+        elements.status.textContent = "Loading the website list…";
+        elements.slide.hidden = true;
+        elements.emptyState.hidden = true;
+        elements.progress.setAttribute("aria-valuenow", "0");
+        elements.progressFill.style.width = "0";
+        elements.availability.textContent = "Verifying links";
+        elements.counter.textContent = "Checking the list";
+        elements.next.disabled = true;
+        elements.previous.disabled = true;
+        elements.random.disabled = true;
+
+        try {
+          const response = await fetch(new URL("sites.json", window.location.href), {
+            cache: "no-store",
+          });
+          if (!response.ok) {
+            throw new Error(`Could not load the generated website list (HTTP ${response.status}).`);
+          }
+
+          const sites = await response.json();
+          if (!Array.isArray(sites) || sites.some((site) => !site.name || !site.url || !site.description)) {
+            throw new Error("The generated website list is invalid.");
+          }
+          for (const site of sites) {
+            site.checkUrl = secureCheckUrl(site.url);
+          }
+          if (sites.length === 0) {
+            throw new Error("The generated website list is empty.");
+          }
+
+          let completed = 0;
+          let nextSite = 0;
+          const results = new Array(sites.length).fill(false);
+          const concurrency = Math.min(10, sites.length);
+
+          elements.status.textContent = `Checking ${sites.length} websites…`;
+
+          async function checkNext() {
+            while (nextSite < sites.length) {
+              const siteIndex = nextSite++;
+              results[siteIndex] = await isReachable(sites[siteIndex]);
+              completed += 1;
+              const percent = Math.round((completed / sites.length) * 100);
+              elements.progress.setAttribute("aria-valuenow", String(percent));
+              elements.progressFill.style.width = `${percent}%`;
+              elements.status.textContent =
+                `Checking websites… ${completed} of ${sites.length}`;
+            }
+          }
+
+          await Promise.all(Array.from({ length: concurrency }, checkNext));
+          availableSites = sites.filter((_, index) => results[index]);
+          activeIndex = 0;
+
+          elements.availability.textContent = `${availableSites.length} responding`;
+          if (availableSites.length === 0) {
+            elements.counter.textContent = "No available websites";
+            elements.emptyMessage.textContent =
+              "None of the listed websites responded to a browser connection check. Try again in a little while.";
+            elements.emptyState.hidden = false;
+            elements.status.textContent = `Checked ${sites.length} websites.`;
+            return;
+          }
+
+          elements.slide.hidden = false;
+          renderSlide();
+          elements.status.textContent =
+            `${availableSites.length} of ${sites.length} websites responded. Use the arrows or ← → keys to browse.`;
+        } catch (error) {
+          elements.availability.textContent = "Unable to load";
+          elements.counter.textContent = "List unavailable";
+          elements.emptyMessage.textContent = error.message;
+          elements.emptyState.hidden = false;
+          elements.status.classList.add("error");
+          elements.status.textContent = "Could not load the website list.";
+        }
+      }
+
+      elements.previous.addEventListener("click", () => showSlide(activeIndex - 1));
+      elements.next.addEventListener("click", () => showSlide(activeIndex + 1));
+      elements.random.addEventListener("click", () => {
+        if (availableSites.length < 2) return;
+        const offset = 1 + Math.floor(Math.random() * (availableSites.length - 1));
+        showSlide(activeIndex + offset);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.altKey || event.ctrlKey || event.metaKey) return;
+        if (event.key === "ArrowLeft" && availableSites.length > 1) {
+          showSlide(activeIndex - 1);
+        } else if (event.key === "ArrowRight" && availableSites.length > 1) {
+          showSlide(activeIndex + 1);
+        }
+      });
+
+      loadSites();
+    </script>
+  </body>
+</html>

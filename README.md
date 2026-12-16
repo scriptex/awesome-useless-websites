@@ -154,6 +154,22 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [BhookFlix](https://www.bhookflix.com) - Order food, watch the rider get close, and never receive it.
 
+[Harry Potter House Quiz](https://harrypotterhousequiz.net/) - Answer twelve Hogwarts scenarios in an unofficial house quiz and see the choices behind your result.
+
+[Can you feel 4 seconds?](https://artigram.cafeboon.com/p/yag434q) - Hold a red button blind for exactly 4 seconds and see how far off you were.
+
+[Pet the Cat](https://catsudoku.org/pet-the-cat) - Stroke a virtual cat with your mouse or finger and listen to it purr.
+
+[Monglebee Playground](https://monglebee-works.github.io/en/play/) - A shelf of tiny useless web toys, from a button you can press once a day to a backward clock and a New Year resolution expiry label.
+
+[Sablet](https://sablet.xn--udsye.art/) - An anonymous reading room curated by a silent black cat where you send the cat over the eaves to fetch a stranger's wax-sealed note.
+
+[Piggy Wash 3D](https://minigamegpt.com/games/piggy-wash/) - Hose the mud off a muddy 3D piglet until it is spotless, for no reason at all.
+
+[FLAMES Game](https://www.lovecalcs.com/flames-game) - The old school-notebook game online: type two names, cross out the shared letters and see if you end up Friends, Lovers or Enemies.
+
+[vivyTV](https://vivyv.com) - A small anime streaming site I built myself. No ads, no popups, just open and watch.
+
 [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/) - Smash endless waves of haunted scarecrows in a 3D WebGL2 autumn arena melee brawler, free in the browser with no sign-up.
 
 ## Contributing guidelines
