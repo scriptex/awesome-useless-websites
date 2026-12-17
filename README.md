@@ -176,6 +176,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Capsule 2027](https://viral-capsule-b057.pages.dev) - Seal 2026 memories and predictions into 12 month doors (Jan-Dec) that all open at once at 2027-01-01T00:00:00Z; free, no sign-up.
 
+[Catplay – Pet Your Own Cat](https://catplay.games/#your-cat) - Pet a photo of your own cat and scratch its favorite spot to make hearts float up.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
