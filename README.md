@@ -174,6 +174,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Quiz Standard](https://quizstandard.com/) - Take a personality test and receive a solemn official certificate with a number, a classification and a seal.
 
+[Catplay – Pet Your Own Cat](https://catplay.games/#your-cat) - Pet a photo of your own cat and scratch its favorite spot to make hearts float up.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
