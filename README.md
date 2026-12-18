@@ -180,6 +180,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Robot Rooms](https://thingspool.net/RobotRooms/page.html?ref=awesome-useless) - Wander a 3D world of rooms in your browser, build whatever you like out of blocks, and chat with whoever is around, robot pets included.
 
+[Undertale SOUL Quiz](https://cv.cm/en/tests/undertale-soul/) - Answer 14 questions in an unofficial, spoiler-free quiz to find your SOUL color, from red Determination to yellow Justice.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
