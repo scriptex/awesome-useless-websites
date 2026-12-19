@@ -182,6 +182,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Undertale SOUL Quiz](https://cv.cm/en/tests/undertale-soul/) - Answer 14 questions in an unofficial, spoiler-free quiz to find your SOUL color, from red Determination to yellow Justice.
 
+[Bonk Newton](https://bonknewton.com/) - Drop an apple on Isaac Newton to reveal answers across 300 sourced science, space, animal and history trivia questions; free, no ads or sign-up.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
