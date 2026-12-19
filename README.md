@@ -184,6 +184,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Bonk Newton](https://bonknewton.com/) - Drop an apple on Isaac Newton to reveal answers across 300 sourced science, space, animal and history trivia questions; free, no ads or sign-up.
 
+[cringe.am](https://cringe.am/) - Take a quiz to find out which household item you are, get your most awkward story rated for cringe from 0 to 100, and read made-up news about everyday embarrassment.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
