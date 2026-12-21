@@ -186,6 +186,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [cringe.am](https://cringe.am/) - Take a quiz to find out which household item you are, get your most awkward story rated for cringe from 0 to 100, and read made-up news about everyday embarrassment.
 
+[Obsession Animation](https://obsessionanimation.app/) - Drag a cartoon reaction slider from Disgust to Really Obsessed across four illustrated styles, or send a friend a secret-note card to answer back.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
