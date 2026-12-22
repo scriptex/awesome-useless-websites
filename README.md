@@ -190,6 +190,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Bopbop](https://www.bopbop.toys/) - Pop soap bubbles, scrub muddy rugs, and hatch chicks in 14 free browser games with playful sound effects.
 
+[Someone Left This Ladder](https://playbluebird.com/ladder/) - Watch a crowd of tiny climbers take turns on a real ladder that an unknown player left on a pixel mountain, with a live count of everyone it has helped.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
