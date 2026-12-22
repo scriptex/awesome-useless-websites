@@ -188,6 +188,10 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Obsession Animation](https://obsessionanimation.app/) - Drag a cartoon reaction slider from Disgust to Really Obsessed across four illustrated styles, or send a friend a secret-note card to answer back.
 
+[Bopbop](https://www.bopbop.toys/) - Pop soap bubbles, scrub muddy rugs, and hatch chicks in 14 free browser games with playful sound effects.
+
+[Someone Left This Ladder](https://playbluebird.com/ladder/) - Watch a crowd of tiny climbers take turns on a real ladder that an unknown player left on a pixel mountain, with a live count of everyone it has helped.
+
 [PlayFind](https://findasmallgametoplay.com/) - Pick a small browser game from a curated collection and play it right away, with no download or sign-up.
 
 ## Contributing guidelines
