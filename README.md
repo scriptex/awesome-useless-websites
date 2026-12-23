@@ -194,6 +194,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [PlayFind](https://findasmallgametoplay.com/) - Pick a small browser game from a curated collection and play it right away, with no download or sign-up.
 
+[RAREBOT](https://rarebot.finnstergram.com/?from=site-useless) - A trivia game where the obvious answer is worth almost nothing, so you spend twenty-five seconds trying to know something nobody else would say.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
