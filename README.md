@@ -194,6 +194,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [PlayFind](https://findasmallgametoplay.com/) - Pick a small browser game from a curated collection and play it right away, with no download or sign-up.
 
+[Sleigh Panic](https://sleighpanic.com/) - Ruin Santa's night with four buttons, then send a friend a link that replays the chaos.
+
 [RAREBOT](https://rarebot.finnstergram.com/?from=site-useless) - A trivia game where the obvious answer is worth almost nothing, so you spend twenty-five seconds trying to know something nobody else would say.
 
 ## Contributing guidelines
