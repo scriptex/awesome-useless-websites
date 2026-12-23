@@ -200,6 +200,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [One Snowfield for the Whole World](https://yorben.me/snowfield/) - Draw in the snow on a real map of the world that everybody shares, live, until a little red snowplow or fresh snow covers your masterpiece.
 
+[Your Name in Fireworks](https://yorben.me/new-year/) - Type any name and fireworks spell it out above a snowy village. Then send somebody the link so they can light the fuse themselves.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
