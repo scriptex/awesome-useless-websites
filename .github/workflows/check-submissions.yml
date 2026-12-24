@@ -1,0 +1,43 @@
+name: Check new website submissions
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+
+permissions:
+  contents: read
+
+jobs:
+  check-submissions:
+    name: Check submissions
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout pull request
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch base branch
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: git fetch origin "$BASE_REF"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Check duplicate and loadable submissions
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: npm run check-submissions -- "origin/$BASE_REF" "HEAD"
