@@ -202,6 +202,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Santa Has Too Many Presents](https://santahastoomany.com/) - Pay A$1.99 to send a friend a present that does not exist, and watch Santa drop it over their city.
 
+[Sharpest Nation](https://sharpestnation.com/) - Cut a watermelon, a gummy bear and a block of butter exactly in half for your country, then send a friend a link to beat your cut.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
