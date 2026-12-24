@@ -42,7 +42,14 @@ const normalizeUrl = (address) => {
   return url.href.replace(/\/$/, "");
 };
 
-const git = (...args) => execFileSync("git", args, { encoding: "utf8" });
+const git = (...args) =>
+  execFileSync("/usr/bin/git", args, {
+    encoding: "utf8",
+    env: {
+      ...process.env,
+      PATH: "/usr/bin:/bin",
+    },
+  });
 
 const getAddedEntries = (baseRef, headRef) => {
   const baseMarkdown = git("show", `${baseRef}:README.md`);
