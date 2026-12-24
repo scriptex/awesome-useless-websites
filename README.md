@@ -200,6 +200,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [One Snowfield for the Whole World](https://yorben.me/snowfield/) - Draw in the snow on a real map of the world that everybody shares, live, until a little red snowplow or fresh snow covers your masterpiece.
 
+[Your Name in a Prime Number](https://adityarawat2007.github.io/primehive/name/) - Type your name and your browser hunts down a prime number around a thousand digits long that has it drawn in the digits.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
