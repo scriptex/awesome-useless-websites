@@ -200,6 +200,12 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [One Snowfield for the Whole World](https://yorben.me/snowfield/) - Draw in the snow on a real map of the world that everybody shares, live, until a little red snowplow or fresh snow covers your masterpiece.
 
+[Santa Has Too Many Presents](https://santahastoomany.com/) - Pay A$1.99 to send a friend a present that does not exist, and watch Santa drop it over their city.
+
+[Sharpest Nation](https://sharpestnation.com/) - Cut a watermelon, a gummy bear and a block of butter exactly in half for your country, then send a friend a link to beat your cut.
+
+[Your Name in a Prime Number](https://adityarawat2007.github.io/primehive/name/) - Type your name and your browser hunts down a prime number around a thousand digits long that has it drawn in the digits.
+
 [Your Name in Fireworks](https://yorben.me/new-year/) - Type any name and fireworks spell it out above a snowy village. Then send somebody the link so they can light the fuse themselves.
 
 ## Contributing guidelines
