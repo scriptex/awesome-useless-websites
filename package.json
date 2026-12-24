@@ -1,6 +1,12 @@
 {
+  "type": "module",
   "private": true,
   "scripts": {
-    "build": "node scripts/build.js"
+    "build": "node scripts/build.js",
+    "check-submissions": "node scripts/check-submissions.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "playwright": "1.57.0"
   }
 }
