@@ -208,7 +208,7 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Your Name in Fireworks](https://yorben.me/new-year/) - Type any name and fireworks spell it out above a snowy village. Then send somebody the link so they can light the fuse themselves.
 
-[Lamp Town](https://lumi.realgroup.app) - Clear lines to light lanterns before the dark takes your board, and watch a tiny village grow.
+[Lamp Town](https://lamptown.app) - Clear lines to light lanterns before the dark takes your board, and watch a tiny village grow.
 
 ## Contributing guidelines
 
