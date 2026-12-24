@@ -299,7 +299,6 @@
         height: 100%;
         border: 0;
         border-radius: 50%;
-        background: #fffefa;
       }
 
       .art-core {
@@ -763,8 +762,15 @@
         elements.siteName.textContent = site.name;
         elements.siteDescription.textContent = site.description;
         elements.visitLink.href = site.url;
+
+        const nextFrame = elements.sideFrame.cloneNode(false);
+
+        nextFrame.removeAttribute("src");
+        nextFrame.title = `${site.name} website preview`;
+
+        elements.sideFrame.replaceWith(nextFrame);
+        elements.sideFrame = nextFrame;
         elements.sideFrame.src = site.url;
-        elements.sideFrame.title = `${site.name} website preview`;
         elements.counter.textContent = `${String(activeIndex + 1).padStart(2, "0")} / ${String(availableSites.length).padStart(2, "0")} available`;
         elements.progressFill.style.width = `${((activeIndex + 1) / availableSites.length) * 100}%`;
         elements.previous.disabled = availableSites.length < 2;
