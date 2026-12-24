@@ -1,14 +1,16 @@
+import path from "node:path";
 import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 
 import { chromium } from "playwright";
 
-const ENTRY_PATTERN = /^\[([^\]]+)\]\((https?:\/\/[^)]+)\)\s*-\s*(.+)$/;
+const ENTRY_PATTERN = /^\[([^\]]+)\]\((https?:\/\/[^)]+)\)\s*-\s*(.+)$/i;
 
 // prettier-ignore
 const getSection = (markdown) => markdown.split(/^## Useless Websites\s*$/m)[1]?.split(/^## /m)[0] || "";
 
-const parseEntries = (markdown) =>
+export const parseEntries = (markdown) =>
   getSection(markdown)
     .split(/\r?\n/)
     .flatMap((line) => {
@@ -23,10 +25,11 @@ const parseEntries = (markdown) =>
       ];
     });
 
-const normalizeUrl = (address) => {
+export const normalizeUrl = (address) => {
   const url = new URL(address);
 
   url.hash = "";
+  url.search = url.search === "?" ? "" : url.search;
   url.hostname = url.hostname.toLowerCase();
   url.protocol = url.protocol.toLowerCase();
 
@@ -51,7 +54,7 @@ const git = (...args) =>
     },
   });
 
-const getAddedEntries = (baseRef, headRef) => {
+export const getAddedEntries = (baseRef, headRef) => {
   const baseMarkdown = git("show", `${baseRef}:README.md`);
   const headMarkdown = readFileSync("README.md", "utf8");
   const baseUrls = new Set(parseEntries(baseMarkdown).map(({ url }) => url));
@@ -82,22 +85,18 @@ const getAddedEntries = (baseRef, headRef) => {
   };
 };
 
-async function main() {
-  const [baseRef = "HEAD^", headRef = "HEAD"] = process.argv.slice(2);
-
-  const { baseUrls, addedUrls, headMarkdown } = getAddedEntries(
-    baseRef,
-    headRef,
-  );
-
+export const checkDuplicateSubmissions = ({
+  baseUrls,
+  addedUrls,
+  headMarkdown,
+}) => {
   const headEntries = parseEntries(headMarkdown);
   const headUrlCounts = new Map();
+  const failures = [];
 
   for (const { url } of headEntries) {
     headUrlCounts.set(url, (headUrlCounts.get(url) || 0) + 1);
   }
-
-  const failures = [];
 
   for (const [url, name] of addedUrls) {
     if (baseUrls.has(url)) {
@@ -111,6 +110,72 @@ async function main() {
     }
   }
 
+  return failures;
+};
+
+export const checkBrowserLoads = async (
+  addedUrls,
+  launchBrowser = () => chromium.launch({ headless: true }),
+) => {
+  if (addedUrls.size === 0) {
+    return [];
+  }
+
+  const failures = [];
+  const browser = await launchBrowser();
+
+  try {
+    for (const [url, name] of addedUrls) {
+      const context = await browser.newContext({
+        userAgent:
+          "Mozilla/5.0 (compatible; awesome-useless-websites-check/1.0)",
+      });
+      const page = await context.newPage();
+
+      try {
+        const response = await page.goto(url, {
+          waitUntil: "domcontentloaded",
+          timeout: 30_000,
+        });
+
+        if (!response) {
+          failures.push(
+            `Browser load failed: "${name}" (${url}) returned no response.`,
+          );
+        } else if (response.status() >= 400) {
+          failures.push(
+            `Browser load failed: "${name}" (${url}) returned HTTP ${response.status()}.`,
+          );
+        }
+      } catch (error) {
+        failures.push(
+          `Browser load failed: "${name}" (${url}) - ${error.message}`,
+        );
+      } finally {
+        await context.close();
+      }
+    }
+  } finally {
+    await browser.close();
+  }
+
+  return failures;
+};
+
+export async function main() {
+  const [baseRef = "HEAD^", headRef = "HEAD"] = process.argv.slice(2);
+
+  const { baseUrls, addedUrls, headMarkdown } = getAddedEntries(
+    baseRef,
+    headRef,
+  );
+
+  const failures = checkDuplicateSubmissions({
+    baseUrls,
+    addedUrls,
+    headMarkdown,
+  });
+
   if (addedUrls.size === 0) {
     console.log("No new website submissions found in README.md.");
   } else {
@@ -118,46 +183,9 @@ async function main() {
   }
 
   if (addedUrls.size > 0) {
-    const browser = await chromium.launch({ headless: true });
+    const browserFailures = await checkBrowserLoads(addedUrls);
 
-    try {
-      for (const [url, name] of addedUrls) {
-        const context = await browser.newContext({
-          userAgent:
-            "Mozilla/5.0 (compatible; awesome-useless-websites-check/1.0)",
-        });
-        const page = await context.newPage();
-
-        try {
-          const response = await page.goto(url, {
-            waitUntil: "domcontentloaded",
-            timeout: 30_000,
-          });
-
-          if (!response) {
-            failures.push(
-              `Browser load failed: "${name}" (${url}) returned no response.`,
-            );
-          } else if (response.status() >= 400) {
-            failures.push(
-              `Browser load failed: "${name}" (${url}) returned HTTP ${response.status()}.`,
-            );
-          } else {
-            console.log(
-              `Loaded "${name}" (${url}) with HTTP ${response.status()}.`,
-            );
-          }
-        } catch (error) {
-          failures.push(
-            `Browser load failed: "${name}" (${url}) - ${error.message}`,
-          );
-        } finally {
-          await context.close();
-        }
-      }
-    } finally {
-      await browser.close();
-    }
+    failures.push(...browserFailures);
   }
 
   if (failures.length > 0) {
@@ -171,7 +199,13 @@ async function main() {
   }
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+const isMainModule =
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isMainModule) {
+  main().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}
