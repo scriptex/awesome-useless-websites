@@ -8,7 +8,9 @@
       content="A carousel of the internet's most gloriously useless websites."
     />
     <meta name="theme-color" content="#f5f4ee" />
+
     <title>Useless Websites — The Internet's Least Productive Index</title>
+
     <style>
       :root {
         color-scheme: light;
@@ -33,8 +35,7 @@
           radial-gradient(ellipse at 12% 18%, #e8ebd9 0, transparent 34rem),
           var(--paper);
         color: var(--ink);
-        font-family:
-          "Avenir Next", Avenir, "Segoe UI", sans-serif;
+        font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
       }
 
       button,
@@ -290,6 +291,16 @@
           radial-gradient(circle at 50% 50%, #eff7d7 0 65%, transparent 65.5%);
       }
 
+      .slide-frame {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        border-radius: 50%;
+      }
+
       .art-core {
         position: relative;
         display: grid;
@@ -303,6 +314,7 @@
         font-family: Georgia, serif;
         font-size: 36px;
         transform: rotate(-12deg);
+        z-index: 1;
       }
 
       .art-label {
@@ -318,6 +330,7 @@
         font-size: 9px;
         letter-spacing: 0.08em;
         transform: rotate(5deg);
+        z-index: 1;
       }
 
       .carousel-bottom {
@@ -546,8 +559,10 @@
       <header class="topbar">
         <a class="brand" href="./" aria-label="Useless websites home">
           <span class="brand-mark" aria-hidden="true">◎</span>
+
           <span>THE USELESS INDEX</span>
         </a>
+
         <span class="topbar-note">A catalog of important nothing</span>
       </header>
 
@@ -555,8 +570,10 @@
         <section class="intro" aria-labelledby="page-title">
           <div>
             <p class="eyebrow">The internet's least productive index</p>
+
             <h1 id="page-title">A little less <em>useful.</em></h1>
           </div>
+
           <p class="intro-copy">
             A hand-picked collection of websites with absolutely no pressing
             reason to exist. And yet, here we are.
@@ -566,47 +583,109 @@
         <section class="carousel" aria-label="Useless websites carousel">
           <div class="carousel-top">
             <span class="slide-meta" id="counter">Checking the list</span>
-            <span class="live-indicator" id="availability">Verifying links</span>
+
+            <span class="live-indicator" id="availability">
+              Verifying links
+            </span>
           </div>
-          <div class="slide" id="slide" aria-live="polite" aria-atomic="true" hidden>
+
+          <div
+            class="slide"
+            id="slide"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          >
             <div class="slide-content">
               <span class="slide-number" id="slide-number"></span>
+
               <h2 id="site-name"></h2>
+
               <p class="slide-description" id="site-description"></p>
-              <a class="visit-link" id="visit-link" target="_blank" rel="noopener noreferrer">
+
+              <a
+                class="visit-link"
+                id="visit-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Visit website <span aria-hidden="true">↗</span>
               </a>
             </div>
+
             <div class="slide-art" aria-hidden="true">
+              <iframe
+                class="slide-frame"
+                id="slide-frame"
+                title="Website preview"
+                loading="lazy"
+              ></iframe>
+
               <span class="art-core">?</span>
+
               <span class="art-label">WHY NOT</span>
             </div>
           </div>
+
           <div class="empty-state" id="empty-state" hidden>
             <h2>Nothing to see here. Literally.</h2>
+
             <p id="empty-message">
-              None of the listed websites responded. Try again in a little while.
+              None of the listed websites responded. Try again in a little
+              while.
             </p>
           </div>
+
           <div class="carousel-bottom">
-            <div class="progress-track" role="progressbar" aria-label="Website checks" aria-valuemin="0" aria-valuemax="100">
+            <div
+              class="progress-track"
+              role="progressbar"
+              aria-label="Website checks"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
               <div class="progress-fill" id="progress-fill"></div>
             </div>
+
             <div class="controls" aria-label="Carousel controls">
               <button class="random-button" id="random" type="button" disabled>
                 <span aria-hidden="true">⤨</span> Surprise me
               </button>
-              <button class="control" id="previous" type="button" aria-label="Previous website" disabled>‹</button>
-              <button class="control" id="next" type="button" aria-label="Next website" disabled>›</button>
+
+              <button
+                class="control"
+                id="previous"
+                type="button"
+                aria-label="Previous website"
+                disabled
+              >
+                ‹
+              </button>
+
+              <button
+                class="control"
+                id="next"
+                type="button"
+                aria-label="Next website"
+                disabled
+              >
+                ›
+              </button>
             </div>
           </div>
         </section>
-        <p class="status" id="status" role="status" aria-live="polite">Reading the README…</p>
+
+        <p class="status" id="status" role="status" aria-live="polite">
+          Reading the README…
+        </p>
       </main>
 
       <footer class="footer">
         <span>Made for people with a few minutes to waste.</span>
-        <a href="https://github.com/scriptex/awesome-useless-websites#useless-websites">
+
+        <a
+          href="https://github.com/scriptex/awesome-useless-websites#useless-websites"
+        >
           The full list lives in the README ↗
         </a>
       </footer>
@@ -629,6 +708,7 @@
         siteName: document.querySelector("#site-name"),
         status: document.querySelector("#status"),
         visitLink: document.querySelector("#visit-link"),
+        sideFrame: document.querySelector("#slide-frame"),
       };
 
       let availableSites = [];
@@ -636,9 +716,11 @@
 
       function secureCheckUrl(address) {
         const url = new URL(address);
+
         if (window.location.protocol === "https:" && url.protocol === "http:") {
           url.protocol = "https:";
         }
+
         return url;
       }
 
@@ -653,6 +735,7 @@
             cache: "no-store",
             signal: controller.signal,
           });
+
           return true;
         } catch (error) {
           if (
@@ -661,6 +744,7 @@
           ) {
             return false;
           }
+
           throw error;
         } finally {
           window.clearTimeout(timeout);
@@ -669,12 +753,24 @@
 
       function renderSlide() {
         const site = availableSites[activeIndex];
-        if (!site) return;
+
+        if (!site) {
+          return;
+        }
 
         elements.slideNumber.textContent = `NO. ${String(activeIndex + 1).padStart(2, "0")}`;
         elements.siteName.textContent = site.name;
         elements.siteDescription.textContent = site.description;
         elements.visitLink.href = site.url;
+
+        const nextFrame = elements.sideFrame.cloneNode(false);
+
+        nextFrame.removeAttribute("src");
+        nextFrame.title = `${site.name} website preview`;
+
+        elements.sideFrame.replaceWith(nextFrame);
+        elements.sideFrame = nextFrame;
+        elements.sideFrame.src = site.url;
         elements.counter.textContent = `${String(activeIndex + 1).padStart(2, "0")} / ${String(availableSites.length).padStart(2, "0")} available`;
         elements.progressFill.style.width = `${((activeIndex + 1) / availableSites.length) * 100}%`;
         elements.previous.disabled = availableSites.length < 2;
@@ -684,6 +780,7 @@
 
       function showSlide(index) {
         activeIndex = (index + availableSites.length) % availableSites.length;
+
         renderSlide();
       }
 
@@ -701,26 +798,39 @@
         elements.random.disabled = true;
 
         try {
-          const response = await fetch(new URL("sites.json", window.location.href), {
-            cache: "no-store",
-          });
+          const response = await fetch(
+            new URL("sites.json", window.location.href),
+            {
+              cache: "no-store",
+            },
+          );
+
           if (!response.ok) {
-            throw new Error(`Could not load the generated website list (HTTP ${response.status}).`);
+            throw new Error(
+              `Could not load the generated website list (HTTP ${response.status}).`,
+            );
           }
 
           const sites = await response.json();
-          if (!Array.isArray(sites) || sites.some((site) => !site.name || !site.url || !site.description)) {
+
+          if (
+            !Array.isArray(sites) ||
+            sites.some((site) => !site.name || !site.url || !site.description)
+          ) {
             throw new Error("The generated website list is invalid.");
           }
+
           for (const site of sites) {
             site.checkUrl = secureCheckUrl(site.url);
           }
+
           if (sites.length === 0) {
             throw new Error("The generated website list is empty.");
           }
 
           let completed = 0;
           let nextSite = 0;
+
           const results = new Array(sites.length).fill(false);
           const concurrency = Math.min(10, sites.length);
 
@@ -729,34 +839,42 @@
           async function checkNext() {
             while (nextSite < sites.length) {
               const siteIndex = nextSite++;
+
               results[siteIndex] = await isReachable(sites[siteIndex]);
+
               completed += 1;
+
               const percent = Math.round((completed / sites.length) * 100);
+
               elements.progress.setAttribute("aria-valuenow", String(percent));
               elements.progressFill.style.width = `${percent}%`;
-              elements.status.textContent =
-                `Checking websites… ${completed} of ${sites.length}`;
+              elements.status.textContent = `Checking websites… ${completed} of ${sites.length}`;
             }
           }
 
           await Promise.all(Array.from({ length: concurrency }, checkNext));
+
           availableSites = sites.filter((_, index) => results[index]);
           activeIndex = 0;
 
           elements.availability.textContent = `${availableSites.length} responding`;
+
           if (availableSites.length === 0) {
             elements.counter.textContent = "No available websites";
-            elements.emptyMessage.textContent =
-              "None of the listed websites responded to a browser connection check. Try again in a little while.";
+
+            // prettier-ignore
+            elements.emptyMessage.textContent = "None of the listed websites responded to a browser connection check. Try again in a little while.";
             elements.emptyState.hidden = false;
             elements.status.textContent = `Checked ${sites.length} websites.`;
+
             return;
           }
 
           elements.slide.hidden = false;
+
           renderSlide();
-          elements.status.textContent =
-            `${availableSites.length} of ${sites.length} websites responded. Use the arrows or ← → keys to browse.`;
+
+          elements.status.textContent = `${availableSites.length} of ${sites.length} websites responded. Use the arrows or ← → keys to browse.`;
         } catch (error) {
           elements.availability.textContent = "Unable to load";
           elements.counter.textContent = "List unavailable";
@@ -767,16 +885,27 @@
         }
       }
 
-      elements.previous.addEventListener("click", () => showSlide(activeIndex - 1));
+      elements.previous.addEventListener("click", () =>
+        showSlide(activeIndex - 1),
+      );
+
       elements.next.addEventListener("click", () => showSlide(activeIndex + 1));
       elements.random.addEventListener("click", () => {
-        if (availableSites.length < 2) return;
+        if (availableSites.length < 2) {
+          return;
+        }
+
+        // prettier-ignore
         const offset = 1 + Math.floor(Math.random() * (availableSites.length - 1));
+
         showSlide(activeIndex + offset);
       });
 
       document.addEventListener("keydown", (event) => {
-        if (event.altKey || event.ctrlKey || event.metaKey) return;
+        if (event.altKey || event.ctrlKey || event.metaKey) {
+          return;
+        }
+
         if (event.key === "ArrowLeft" && availableSites.length > 1) {
           showSlide(activeIndex - 1);
         } else if (event.key === "ArrowRight" && availableSites.length > 1) {

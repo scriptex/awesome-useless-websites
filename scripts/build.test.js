@@ -100,3 +100,14 @@ test("build creates dist/index.html and dist/sites.json", (context) => {
     ],
   );
 });
+
+test("carousel recreates iframe previews when navigation changes slides", () => {
+  const html = fs.readFileSync(
+    new URL("../index.html", import.meta.url),
+    "utf8",
+  );
+
+  assert.match(html, /cloneNode\(false\)/);
+  assert.match(html, /replaceWith\(nextFrame\)/);
+  assert.match(html, /removeAttribute\("src"\)/);
+});
