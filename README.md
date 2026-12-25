@@ -212,6 +212,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Lamp Town](https://lamptown.app) - Clear lines to light lanterns before the dark takes your board, and watch a tiny village grow.
 
+[Goldie, the AI with a Three-Second Memory](https://getramenai.com/goldie/) - Talk to a goldfish that forgets you every three seconds, until you stick a note on her bowl.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
