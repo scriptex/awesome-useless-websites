@@ -214,6 +214,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Goldie, the AI with a Three-Second Memory](https://getramenai.com/goldie/) - Talk to a goldfish that forgets you every three seconds, until you stick a note on her bowl.
 
+[Your Repo as a Christmas Tree](https://superaligned.to/xmas) - Type any public GitHub repo and see it as a 3D Christmas tree, where more commits make a bigger tree.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
