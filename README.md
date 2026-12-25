@@ -216,6 +216,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [SoundboardTap](https://soundboardtap.com/meme-soundboard) - Mash 340 arcade meme and comedy sound buttons synthesized entirely in your browser with Web Audio API, complete with live pitch/reverb sliders and zero MP3 downloads.
 
+[Koi Pond](https://koi-pond.chengmarc.com/) - Japanese koi swim all over the page. Click an empty spot to feed them, or make them very big for your cat.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
