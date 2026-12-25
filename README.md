@@ -218,6 +218,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Koi Pond](https://koi-pond.chengmarc.com/) - Japanese koi swim all over the page. Click an empty spot to feed them, or make them very big for your cat.
 
+[Your Repo as a Christmas Tree](https://superaligned.to/xmas) - Type any public GitHub repo and see it as a 3D Christmas tree, where more commits make a bigger tree.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
