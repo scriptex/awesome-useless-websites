@@ -1,6 +1,8 @@
-# Awesome Useless Websites [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Analytics](https://ga-beacon-361907.ew.r.appspot.com/UA-83446952-1/github.com/scriptex/awesome-useless-websites/README.md?pixel)](https://github.com/scriptex/awesome-useless-websites/)
+# Awesome Useless Websites [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Analytics](https://ga-beacon.atanas.info/api/analytics?account=UA-83446952-1&page=GitHub.com/scriptex/awesome-useless-websites&pixel)](https://github.com/scriptex/awesome-useless-websites/)
 
 > A curated list of pointless yet funny websites
+
+[Visit the Internet's least productive index](https://useless.atanas.info)
 
 Welcome to the most useless place on Github.
 
