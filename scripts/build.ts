@@ -2,10 +2,20 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-export const getUselessWebsitesSection = (markdown) =>
+export const ENTRY_PATTERN = /^\[([^\]]+)\]\((https?:\/\/[^)]+)\)\s*-\s*(.+)$/i;
+
+export interface Site {
+  name: string;
+  url: string;
+  description: string;
+}
+
+export const getUselessWebsitesSection = (
+  markdown: string,
+): string | undefined =>
   markdown.split(/^## Useless Websites\s*$/m)[1]?.split(/^## /m)[0];
 
-export const parseUselessWebsites = (markdown) => {
+export const parseUselessWebsites = (markdown: string): Site[] => {
   const section = getUselessWebsitesSection(markdown);
 
   if (!section) {
@@ -15,15 +25,13 @@ export const parseUselessWebsites = (markdown) => {
   }
 
   const sites = section.split(/\r?\n/).flatMap((line) => {
-    const match = line.match(
-      /^\[([^\]]+)\]\((https?:\/\/[^)]+)\)\s*-\s*(.+)$/i,
-    );
+    const match = line.match(ENTRY_PATTERN);
 
     if (!match) {
       return [];
     }
 
-    const [, name, address, description] = match;
+    const [, name = "", address = "", description = ""] = match;
     const url = new URL(address);
 
     if (!["http:", "https:"].includes(url.protocol)) {
@@ -51,7 +59,7 @@ export const parseUselessWebsites = (markdown) => {
   return sites;
 };
 
-export const build = (root) => {
+export const build = (root: string): Site[] => {
   const readme = fs.readFileSync(path.join(root, "README.md"), "utf8");
   const sites = parseUselessWebsites(readme);
   const output = path.join(root, "dist");

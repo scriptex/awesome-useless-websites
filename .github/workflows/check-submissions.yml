@@ -4,6 +4,13 @@ on:
   pull_request:
     paths:
       - "README.md"
+      - ".github/workflows/check-submissions.yml"
+      - "index.html"
+      - "package.json"
+      - "package-lock.json"
+      - "scripts/**"
+      - "src/**"
+      - "tsconfig.json"
 
 permissions:
   contents: read
@@ -11,14 +18,13 @@ permissions:
 jobs:
   check-submissions:
     name: Check submissions
-    runs-on: ubuntu-24.04
+    # Pinned: a newer image or Node.js can break the installed Playwright version.
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
 
     steps:
       - name: Checkout pull request
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+        uses: actions/checkout@v6
 
       - name: Fetch base branch
         env:
@@ -26,19 +32,28 @@ jobs:
         run: git fetch origin "$BASE_REF"
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: lts/*
+          node-version: 26
           cache: npm
 
       - name: Install dependencies
         run: npm ci --ignore-scripts
 
+      - name: Check types
+        run: npm run typecheck
+
       - name: Test submission checks
         run: npm test
 
+      - name: Build website
+        run: npm run build
+
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
+
+      - name: Test in Chromium
+        run: npm run test:browser
 
       - name: Check duplicate and loadable submissions
         env:
