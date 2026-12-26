@@ -227,4 +227,4 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-loadSites();
+await loadSites();

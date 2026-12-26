@@ -637,14 +637,15 @@
           </div>
 
           <div class="carousel-bottom">
-            <progress
+            <div
               class="progress-track"
+              role="progressbar"
               aria-label="Website checks"
               aria-valuemin="0"
               aria-valuemax="100"
             >
               <div class="progress-fill" id="progress-fill"></div>
-            </progress>
+            </div>
 
             <div class="controls" aria-label="Carousel controls">
               <button class="random-button" id="random" type="button" disabled>
@@ -674,9 +675,9 @@
           </div>
         </section>
 
-        <output class="status" id="status" aria-live="polite">
+        <p class="status" id="status" role="status" aria-live="polite">
           Reading the README…
-        </output>
+        </p>
       </main>
 
       <footer class="footer">
