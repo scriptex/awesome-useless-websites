@@ -2,7 +2,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "node scripts/build.ts && tsc -p src",
+    "build": "node scripts/build.ts && tsc -p src && cp src/app.css dist/app.css",
     "check-submissions": "node scripts/check-submissions.ts",
     "test": "node --test",
     "test:browser": "node --test scripts/browser.smoke.ts",

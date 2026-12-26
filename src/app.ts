@@ -21,8 +21,7 @@ const elements = {
   emptyState: getElement("#empty-state"),
   next: getElement<HTMLButtonElement>("#next"),
   previous: getElement<HTMLButtonElement>("#previous"),
-  progress: getElement(".progress-track"),
-  progressFill: getElement("#progress-fill"),
+  progress: getElement<HTMLProgressElement>("#progress"),
   random: getElement<HTMLButtonElement>("#random"),
   slide: getElement("#slide"),
   slideNumber: getElement("#slide-number"),
@@ -94,7 +93,7 @@ function renderSlide(): void {
   elements.sideFrame = nextFrame;
   elements.sideFrame.src = site.url;
   elements.counter.textContent = `${String(activeIndex + 1).padStart(2, "0")} / ${String(availableSites.length).padStart(2, "0")} available`;
-  elements.progressFill.style.width = `${((activeIndex + 1) / availableSites.length) * 100}%`;
+  elements.progress.value = ((activeIndex + 1) / availableSites.length) * 100;
   elements.previous.disabled = availableSites.length < 2;
   elements.next.disabled = availableSites.length < 2;
   elements.random.disabled = availableSites.length < 2;
@@ -111,8 +110,7 @@ async function loadSites(): Promise<void> {
   elements.status.textContent = "Loading the website list…";
   elements.slide.hidden = true;
   elements.emptyState.hidden = true;
-  elements.progress.setAttribute("aria-valuenow", "0");
-  elements.progressFill.style.width = "0";
+  elements.progress.value = 0;
   elements.availability.textContent = "Verifying links";
   elements.counter.textContent = "Checking the list";
   elements.next.disabled = true;
@@ -161,8 +159,7 @@ async function loadSites(): Promise<void> {
 
         const percent = Math.round((completed / sites.length) * 100);
 
-        elements.progress.setAttribute("aria-valuenow", String(percent));
-        elements.progressFill.style.width = `${percent}%`;
+        elements.progress.value = percent;
         elements.status.textContent = `Checking websites… ${completed} of ${sites.length}`;
       }
     }

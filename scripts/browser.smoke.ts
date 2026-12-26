@@ -21,6 +21,8 @@ const server = createServer((request, response) => {
   switch (request.url) {
     case "/":
       return send("text/html", readBuilt("index.html"));
+    case "/app.css":
+      return send("text/css", readBuilt("app.css"));
     case "/app.js":
       return send("text/javascript", readBuilt("app.js"));
     case "/sites.json":
@@ -78,8 +80,17 @@ test("built website lists the sites and navigates between them", async () => {
 
     await page.goto(origin);
     await page.locator("#site-name", { hasText: "One" }).waitFor();
+    assert.equal(await page.locator("#progress").getAttribute("value"), "50");
+    assert.equal(
+      await page
+        .locator("#progress")
+        .evaluate((element) => getComputedStyle(element).height),
+      "3px",
+      "app.css is applied",
+    );
     await page.locator("#next").click();
     await page.locator("#site-name", { hasText: "Two" }).waitFor();
+    assert.equal(await page.locator("#progress").getAttribute("value"), "100");
 
     assert.deepEqual(errors, []);
   } finally {
