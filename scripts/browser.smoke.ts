@@ -92,6 +92,17 @@ test("built website lists the sites and navigates between them", async () => {
     await page.locator("#site-name", { hasText: "Two" }).waitFor();
     assert.equal(await page.locator("#progress").getAttribute("value"), "100");
 
+    const preview = await (
+      await page.locator("#slide-frame").elementHandle()
+    )?.contentFrame();
+
+    await preview?.waitForURL(`${origin}/site`);
+    assert.equal(
+      await preview?.evaluate(() => self.origin),
+      "null",
+      "the preview is sandboxed after changing slides",
+    );
+
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();
