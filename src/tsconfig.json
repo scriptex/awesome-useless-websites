@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "target": "es2022",
+    "module": "es2022",
+    "moduleDetection": "force",
+    "types": [],
+    "lib": ["es2022", "dom", "dom.iterable"],
+    "rootDir": ".",
+    "outDir": "../dist"
+  },
+  "include": ["."]
+}

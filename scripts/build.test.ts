@@ -8,7 +8,7 @@ import {
   build,
   getUselessWebsitesSection,
   parseUselessWebsites,
-} from "./build.js";
+} from "./build.ts";
 
 test("getUselessWebsitesSection returns only the Useless Websites section", () => {
   const markdown = `# Example
@@ -23,11 +23,14 @@ Contributing text.
 `;
 
   assert.match(
-    getUselessWebsitesSection(markdown),
+    getUselessWebsitesSection(markdown) ?? "",
     /\[Test\]\(https:\/\/example\.com\)/,
   );
 
-  assert.doesNotMatch(getUselessWebsitesSection(markdown), /Contributing text/);
+  assert.doesNotMatch(
+    getUselessWebsitesSection(markdown) ?? "",
+    /Contributing text/,
+  );
 });
 
 test("parseUselessWebsites creates normalized site entries", () => {
@@ -102,12 +105,12 @@ test("build creates dist/index.html and dist/sites.json", (context) => {
 });
 
 test("carousel recreates iframe previews when navigation changes slides", () => {
-  const html = fs.readFileSync(
-    new URL("../index.html", import.meta.url),
+  const source = fs.readFileSync(
+    new URL("../src/app.ts", import.meta.url),
     "utf8",
   );
 
-  assert.match(html, /cloneNode\(false\)/);
-  assert.match(html, /replaceWith\(nextFrame\)/);
-  assert.match(html, /removeAttribute\("src"\)/);
+  assert.match(source, /cloneNode\(false\)/);
+  assert.match(source, /replaceWith\(nextFrame\)/);
+  assert.match(source, /removeAttribute\("src"\)/);
 });

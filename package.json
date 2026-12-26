@@ -2,11 +2,18 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "node scripts/build.js",
-    "check-submissions": "node scripts/check-submissions.js",
-    "test": "node --test"
+    "build": "node scripts/build.ts && tsc -p src && cp src/app.css dist/app.css",
+    "check-submissions": "node scripts/check-submissions.ts",
+    "test": "node --test",
+    "test:browser": "node --test scripts/browser.smoke.ts",
+    "typecheck": "tsc && tsc -p src --noEmit"
   },
   "devDependencies": {
-    "playwright": "1.57.0"
+    "@types/node": "26.6.12",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2"
+  },
+  "engines": {
+    "node": ">=22.18"
   }
 }
