@@ -222,6 +222,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Call Brenda](https://interviewwhisperer.app/ai-interview-karen) - Call an AI job interviewer with a form, a mug that says NO and very little patience. She hangs up on almost everybody.
 
+[What Monster Is Your Name?](https://dldlstjq1212-spec.github.io/luciddreamhero/nightmare-monster/) - Type any name, yours or your boss's, and meet the 3D nightmare that lives in it, complete with a weakness and a danger level.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
