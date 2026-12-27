@@ -220,6 +220,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Husky Havoc](https://littlegamehall.com/p/husky-havoc/) - Be a husky left home alone for 15 seconds, bite the sofa, the curtain and the painting, and see what it all cost.
 
+[Fill My Mixtape](https://fillmymixtape.com/) - Write your name on a sleepy blank cassette, send the link, and friends feed it songs that remind them of you. Most songs stay sealed until the tape fills up.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
