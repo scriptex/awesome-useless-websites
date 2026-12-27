@@ -214,6 +214,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [What Monster Is Your Name?](https://dldlstjq1212-spec.github.io/luciddreamhero/nightmare-monster/) - Type any name, yours or your boss's, and meet the 3D nightmare that lives in it, complete with a weakness and a danger level.
 
+[Hide a Message Under the Tide](https://yorben.me/tide/) - Write something in the sand and send the link. The sea stays on top of it until somebody slides the tide out with a finger, while a seal watches.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
