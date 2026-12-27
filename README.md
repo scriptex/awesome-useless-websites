@@ -214,6 +214,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [What Monster Is Your Name?](https://dldlstjq1212-spec.github.io/luciddreamhero/nightmare-monster/) - Type any name, yours or your boss's, and meet the 3D nightmare that lives in it, complete with a weakness and a danger level.
 
+[SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names) - Spin a tactile browser wheel of names for classroom picks, lunch debates, or stream giveaways with Web Crypto randomness and custom sound effects.
+
 [Smartest Country Games](https://smartestcountrygames.com/) - Play a 60-second browser geography and trivia duel where every answer pushes your chosen country up a live world leaderboard.
 
 ## Contributing guidelines
