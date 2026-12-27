@@ -214,6 +214,12 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [What Monster Is Your Name?](https://dldlstjq1212-spec.github.io/luciddreamhero/nightmare-monster/) - Type any name, yours or your boss's, and meet the 3D nightmare that lives in it, complete with a weakness and a danger level.
 
+[SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names) - Spin a tactile browser wheel of names for classroom picks, lunch debates, or stream giveaways with Web Crypto randomness and custom sound effects.
+
+[Smartest Country Games](https://smartestcountrygames.com/) - Play a 60-second browser geography and trivia duel where every answer pushes your chosen country up a live world leaderboard.
+
+[Husky Havoc](https://littlegamehall.com/p/husky-havoc/) - Be a husky left home alone for 15 seconds, bite the sofa, the curtain and the painting, and see what it all cost.
+
 [Fill My Mixtape](https://fillmymixtape.com/) - Write your name on a sleepy blank cassette, send the link, and friends feed it songs that remind them of you. Most songs stay sealed until the tape fills up.
 
 ## Contributing guidelines
