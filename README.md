@@ -218,6 +218,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Smartest Country Games](https://smartestcountrygames.com/) - Play a 60-second browser geography and trivia duel where every answer pushes your chosen country up a live world leaderboard.
 
+[Husky Havoc](https://littlegamehall.com/p/husky-havoc/) - Be a husky left home alone for 15 seconds, bite the sofa, the curtain and the painting, and see what it all cost.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
