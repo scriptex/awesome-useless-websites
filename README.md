@@ -214,6 +214,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [What Monster Is Your Name?](https://dldlstjq1212-spec.github.io/luciddreamhero/nightmare-monster/) - Type any name, yours or your boss's, and meet the 3D nightmare that lives in it, complete with a weakness and a danger level.
 
+[Fill My Mixtape](https://fillmymixtape.com/) - Write your name on a sleepy blank cassette, send the link, and friends feed it songs that remind them of you. Most songs stay sealed until the tape fills up.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
