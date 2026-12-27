@@ -216,6 +216,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names) - Spin a tactile browser wheel of names for classroom picks, lunch debates, or stream giveaways with Web Crypto randomness and custom sound effects.
 
+[Smartest Country Games](https://smartestcountrygames.com/) - Play a 60-second browser geography and trivia duel where every answer pushes your chosen country up a live world leaderboard.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
