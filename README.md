@@ -224,6 +224,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Hide a Message Under the Tide](https://yorben.me/tide/) - Write something in the sand and send the link. The sea stays on top of it until somebody slides the tide out with a finger, while a seal watches.
 
+[The World's Volume](https://yorben.me/volume/) - One volume slider for all of humanity. Drag it and the sea gets louder for everybody on earth, until somebody in another country drags it back.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
