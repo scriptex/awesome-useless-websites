@@ -230,6 +230,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Claymation](https://fournarin.github.io/claymation/) - Draw anything, even badly, and it puffs up into a living clay creature with eyes and legs. Then drop it in a clay pond or on a floating island.
 
+[Blackhead Removal Game](https://playblackheadremovalgame.com/) - Sixty seconds, one very busy cartoon nose, and four tools to clean it with. Miss three times and the round is over.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
