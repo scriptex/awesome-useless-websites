@@ -226,6 +226,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [The World's Volume](https://yorben.me/volume/) - One volume slider for all of humanity. Drag it and the sea gets louder for everybody on earth, until somebody in another country drags it back.
 
+[Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play) - Jump across three halls as your ghost repeats your last run and the holes move.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
