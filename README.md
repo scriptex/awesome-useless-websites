@@ -228,6 +228,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play) - Jump across three halls as your ghost repeats your last run and the holes move.
 
+[Claymation](https://fournarin.github.io/claymation/) - Draw anything, even badly, and it puffs up into a living clay creature with eyes and legs. Then drop it in a clay pond or on a floating island.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
