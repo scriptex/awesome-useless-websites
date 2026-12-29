@@ -236,6 +236,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [You Are Nobody](https://0.poam.me/) - There are no names, only numbers, and the next one costs exactly what it says: $1 makes you 1, then somebody pays $2 to be 2. Payments are not open yet, so everybody is still nobody.
 
+[Was it just the wind?](https://justthewindgame.com/was-it-the-wind/) - You heard a noise last night. Say where and when, and it checks the real wind readings and tells you whether it was the wind or you should put out the lights.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
