@@ -232,7 +232,7 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Blackhead Removal Game](https://playblackheadremovalgame.com/) - Sixty seconds, one very busy cartoon nose, and four tools to clean it with. Miss three times and the round is over.
 
-[Old Phone Game Ports](https://xianliflc.github.io/java_port_games/) - Play unofficial ports of Chinese Java games from the keypad phone era in your browser, with fixes and new content.
+[Keypad Era](https://xianliflc.github.io/java_port_games/) - Play unofficial ports of Chinese Java games from the keypad phone era in your browser, with fixes and new content.
 
 ## Contributing guidelines
 
