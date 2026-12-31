@@ -240,6 +240,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [6767 commits](https://6767.stimmie.dev/) - Type a GitHub username and see how many fake commits it takes for the graph to spell 676767.
 
+[Rank Everything](https://settlenothing.com/) - Decide whether a praying mantis is better than Guy Fieri, then watch both move in one ranking of everything.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
