@@ -239,6 +239,7 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 [Was it just the wind?](https://justthewindgame.com/was-it-the-wind/) - You heard a noise last night. Say where and when, and it checks the real wind readings and tells you whether it was the wind or you should put out the lights.
 
 [6767 commits](https://6767.stimmie.dev/) - Type a GitHub username and see how many fake commits it takes for the graph to spell 676767.
+[Rank Everything](https://settlenothing.com/) - Decide whether a praying mantis is better than Guy Fieri, then watch both move in one ranking of everything.
 
 ## Contributing guidelines
 
