@@ -242,6 +242,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Rank Everything](https://settlenothing.com/) - Decide whether a praying mantis is better than Guy Fieri, then watch both move in one ranking of everything.
 
+[Earworm](https://volimbo.com/earworm) - This ear has a song stuck in it. Pull the worm out piece by piece, every piece is one note, and when the head pops out it sings you the whole tune.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
