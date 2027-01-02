@@ -244,6 +244,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Earworm](https://volimbo.com/earworm) - This ear has a song stuck in it. Pull the worm out piece by piece, every piece is one note, and when the head pops out it sings you the whole tune.
 
+[just-damn](https://shivammahajan.com/Damn/) - Press a key to fling another stretched "damn" across the page.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
