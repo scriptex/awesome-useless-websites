@@ -248,6 +248,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Almost Untied](https://volimbo.com/almost) - A knot with twelve threads left. Pull one out, count again and keep going: you are nearly there, and you always will be.
 
+[just-damn](https://shivammahajan.com/Damn/) - Press a key to fling another stretched "damn" across the page.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
