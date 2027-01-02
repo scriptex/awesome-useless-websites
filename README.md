@@ -246,6 +246,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Movie Swear Jar](https://builtuseful.com/swear-jar/) - Every movie pays a quarter per F-word. Guess which of two owes more, or look up how tall a stack of quarters The Wolf of Wall Street would leave behind.
 
+[Almost Untied](https://volimbo.com/almost) - A knot with twelve threads left. Pull one out, count again and keep going: you are nearly there, and you always will be.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
