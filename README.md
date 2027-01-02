@@ -250,6 +250,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [just-damn](https://shivammahajan.com/Damn/) - Press a key to fling another stretched "damn" across the page.
 
+[DOWN](https://oncallready.dev/down/) - A shop's server is down and you are the one who has to fix it. Type real Linux commands while the manager writes to you and the lost orders add up, or delete the whole server and read what she says.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
