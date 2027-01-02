@@ -232,7 +232,7 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Blackhead Removal Game](https://playblackheadremovalgame.com/) - Sixty seconds, one very busy cartoon nose, and four tools to clean it with. Miss three times and the round is over.
 
-[Keypad Era](https://xianliflc.github.io/java_port_games/) - Play unofficial ports of Java games from the keypad phone era in your browser, with fixes and new content.
+[Keypad Era](https://xianliflc.github.io/java_port_games/) - Unofficial multi-platform ports of Java games from the keypad phone era, to download or play online, with fixes and new content.
 
 [You Are Nobody](https://0.poam.me/) - There are no names, only numbers, and the next one costs exactly what it says: $1 makes you 1, then somebody pays $2 to be 2. Payments are not open yet, so everybody is still nobody.
 
@@ -243,6 +243,10 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 [Rank Everything](https://settlenothing.com/) - Decide whether a praying mantis is better than Guy Fieri, then watch both move in one ranking of everything.
 
 [Earworm](https://volimbo.com/earworm) - This ear has a song stuck in it. Pull the worm out piece by piece, every piece is one note, and when the head pops out it sings you the whole tune.
+
+[Movie Swear Jar](https://builtuseful.com/swear-jar/) - Every movie pays a quarter per F-word. Guess which of two owes more, or look up how tall a stack of quarters The Wolf of Wall Street would leave behind.
+
+[Almost Untied](https://volimbo.com/almost) - A knot with twelve threads left. Pull one out, count again and keep going: you are nearly there, and you always will be.
 
 [just-damn](https://shivammahajan.com/Damn/) - Press a key to fling another stretched "damn" across the page.
 
