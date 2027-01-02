@@ -252,6 +252,8 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [DOWN](https://oncallready.dev/down/) - A shop's server is down and you are the one who has to fix it. Type real Linux commands while the manager writes to you and the lost orders add up, or delete the whole server and read what she says.
 
+[Sea lantern](https://sea.naoufalchobah.com/) - Write a name and its letters cut a brass lantern over a night sea, while real stars spell it in the sky. Then drag the night to sunrise, or step inside the lantern.
+
 ## Contributing guidelines
 
 **If you wish to add more to this list, please read the [contribution guidelines](https://github.com/scriptex/awesome-useless-websites/blob/master/CONTRIBUTING.md).**
