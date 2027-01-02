@@ -232,7 +232,7 @@ Here you will find an extensive list of useless (and funny) websites. I knew abo
 
 [Blackhead Removal Game](https://playblackheadremovalgame.com/) - Sixty seconds, one very busy cartoon nose, and four tools to clean it with. Miss three times and the round is over.
 
-[Keypad Era](https://xianliflc.github.io/java_port_games/) - Play unofficial ports of Java games from the keypad phone era in your browser, with fixes and new content.
+[Keypad Era](https://xianliflc.github.io/java_port_games/) - Unofficial multi-platform ports of Java games from the keypad phone era, to download or play online, with fixes and new content.
 
 [You Are Nobody](https://0.poam.me/) - There are no names, only numbers, and the next one costs exactly what it says: $1 makes you 1, then somebody pays $2 to be 2. Payments are not open yet, so everybody is still nobody.
 
